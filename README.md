@@ -10,10 +10,6 @@
 
 <br>
 
-<a href="https://github.com/arikrishna3">
-<img src="https://img.shields.io/github/followers/arikrishna3?style=for-the-badge&logo=github">
-</a>
-
 <a href="https://www.linkedin.com/in/ari-krishna-pandian-7746413b5/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
@@ -22,11 +18,9 @@
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
-<a href="https://github.com/arikrishna3">
+<a href="https://arikrishna3-github-io-m9xo.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white">
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=arikrishna3&label=Profile%20Views&color=6C63FF&style=for-the-badge"/>
 
 </div>
 
